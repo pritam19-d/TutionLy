@@ -121,7 +121,7 @@ android {
 
     namespace "com.tutionly"
     defaultConfig {
-        applicationId "com.tutionly"
+        applicationId "com.tution.ly"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode buildNumber
